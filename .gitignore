@@ -1,0 +1,21 @@
+# Never commit operational data or generated results
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pbix
+*.pbit
+*.joblib
+*.pkl
+*.db
+*.sqlite
+*.pdf
+*.env
+.env*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+**/auditoria/
+**/resultados/
+**/relatorio_auditoria_etl.md
+.DS_Store
