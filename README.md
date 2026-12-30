@@ -11,7 +11,8 @@ How can a training provider estimate the expected dropout rate of a course befor
 
 ## My contribution
 
-I coordinated the three-person team and contributed across the project, with a stronger involvement in the SQL extraction, exploratory data analysis, ETL, predictive modeling and technical documentation. I also contributed to the Power BI solution, although this was not my main focus. We used AI tools during development. The work was developed and delivered as a team.
+The project was developed collaboratively by a team of three, with responsibilities shared among the team members.
+As team leader, I helped coordinate the project and worked mainly on data extraction, exploratory data analysis, ETL, predictive modeling and technical documentation, together with my colleagues.
 
 ## From data to decision
 
