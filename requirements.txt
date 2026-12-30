@@ -1,0 +1,9 @@
+# Dependências principais do projeto (Python 3.12).
+# Intervalos para instalação multiplataforma; validar instalação limpa no ambiente do CESAE.
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.8,<2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+joblib>=1.4,<2
+ipykernel>=6.29,<9
